@@ -67,10 +67,8 @@ enum AttrGetter {
 fn parse_attr_getter(arg: String) -> Result<AttrGetter, LabeledError> {
     if arg == "dn" {
         Ok(AttrGetter::Dn)
-    } else if arg.ends_with("+") {
-        Ok(AttrGetter::Multivalue(
-            arg.trim_end_matches('+').to_string(),
-        ))
+    } else if let Some(stripped) = arg.str_suffix("+") {
+        Ok(AttrGetter::Multivalue(stripped.to_owned()))
     } else {
         Ok(AttrGetter::Single(arg))
     }
