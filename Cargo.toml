@@ -27,3 +27,6 @@ tokio-util = { version = "0.7.20", features = ["rt", "tracing"] }
 tracing = { version = "0.1.44", features = ["std"] }
 tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
 url = "2.5.8"
+
+[dev-dependencies]
+nu-plugin-test-support = "0.117.0"
