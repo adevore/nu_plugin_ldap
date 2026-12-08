@@ -5,7 +5,7 @@ repository = "https://github.com/adevore/nu_plugin_ldap"
 name = "nu_plugin_ldap"
 version = "0.1.1"
 edition = "2024"
-rust-version = "1.97.1"
+rust-version = "1.98.1"
 license = "MIT"
 readme = "README.md"
 keywords = ["ldap", "nu", "nushell", "plugin"]
@@ -20,8 +20,8 @@ bench = false
 
 [dependencies]
 ldap3 = { version = "0.12.1", default-features = false, features = ["tls-rustls-ring"] }
-nu-plugin = "0.116.1"
-nu-protocol = { version = "0.116.1", features = ["plugin"] }
+nu-plugin = "0.117.0"
+nu-protocol = { version = "0.117.0", features = ["plugin"] }
 tokio = { version = "1.54.0", features = ["full"] }
 tokio-util = { version = "0.7.20", features = ["rt", "tracing"] }
 tracing = { version = "0.1.44", features = ["std"] }
